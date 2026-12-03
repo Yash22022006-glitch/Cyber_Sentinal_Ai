@@ -1,0 +1,6 @@
+{
+  "name": "CyberSentinel AI — Investigation & Digital Intelligence",
+  "description": "Local-first cyber patrolling, NCRP complaint intelligence, bilingual investigation assistant, evidence preservation, and risk scoring workspace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
